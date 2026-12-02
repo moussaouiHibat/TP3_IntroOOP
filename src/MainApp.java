@@ -59,6 +59,26 @@ public class MainApp {
         System.out.println("\n=== Book 4 ===");
         book4.displayInfo();
         
+
+     // Task 03: Full Validation Test
+
+     // Test invalid values
+     book4.setPages(0);
+     book4.displayInfo();
+
+     book4.setPages(-10);
+     book4.displayInfo();
+
+     book4.setYear(2050);
+     book4.displayInfo();
+
+     // Test valid values
+     book4.setPages(300);
+     book4.displayInfo();
+
+     book4.setYear(2000);
+     book4.displayInfo();
+
         
         
     }
