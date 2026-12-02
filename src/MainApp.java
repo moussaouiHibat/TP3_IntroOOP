@@ -73,13 +73,20 @@ public class MainApp {
      book4.displayInfo();
 
      // Test valid values
-     book4.setPages(300);
+     book4.setPages(400);
      book4.displayInfo();
 
-     book4.setYear(2000);
+     book4.setYear(2010);
      book4.displayInfo();
 
         
-        
+
+  // Task 4: Test isLongBook()
+
+  System.out.println("Is Book 1 long? " + book1.isLongBook());
+  System.out.println("Is Book 2 long? " + book2.isLongBook());
+  System.out.println("Is Book 3 long? " + book3.isLongBook());
+  System.out.println("Is Book 4 long? " + book4.isLongBook());
+  
     }
 }

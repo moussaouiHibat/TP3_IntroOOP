@@ -106,6 +106,10 @@ public class Book {
             System.out.println("Invalid pages. Must be > 0.");
         }
     }
+    
+    
+
+ 
 
     // 8. Behavior
     public void displayInfo() {
@@ -121,6 +125,12 @@ public class Book {
     public boolean isRecent() {
         return year >= 2020;
     }
+    
+    // Task 4: Check if the book is long
+    public boolean isLongBook() {
+        return pages > 300;
+    }
+
 
     // 10. Static behavior
     public static void resetCounter() {
