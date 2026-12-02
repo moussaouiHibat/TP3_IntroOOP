@@ -14,7 +14,7 @@ public class MainApp {
         book2.setPrice(4500.0);
         book2.setYear(2018);
         book2.setPages(400);
-
+        
         // C. Display both
         System.out.println("=== Book 1 ===");
         book1.displayInfo();
@@ -51,6 +51,15 @@ public class MainApp {
 
         // H. Static counter
         System.out.println("Total books created: " + Book.getBookCount());
+        
+        // Create book4 using Parameterized Constructor **task02
 
+        Book book4 = new Book("IT", "computer science", 500.0, 2000, 208);
+
+        System.out.println("\n=== Book 4 ===");
+        book4.displayInfo();
+        
+        
+        
     }
 }

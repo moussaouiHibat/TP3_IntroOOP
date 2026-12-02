@@ -17,6 +17,7 @@ public class Book {
         this.author = "Unknown";
         this.price = 1.0;
         this.year = 2026;
+        //task01
         this.pages = 1;
 
         bookCount++;
@@ -28,6 +29,7 @@ public class Book {
         setAuthor(author);
         setPrice(price);
         setYear(year);
+        //task01
         setPages(pages);
 
         bookCount++;
@@ -95,7 +97,8 @@ public class Book {
             System.out.println("Invalid year. Must be between 1400 and 2026.");
         }
     }
-
+     //task01
+    
     public void setPages(int pages) {
         if (pages > 0) {
             this.pages = pages;
