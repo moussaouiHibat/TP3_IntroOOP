@@ -4,7 +4,7 @@ public class MainApp {
     public static void main(String[] args) {
 
         // A. Create book1 via the PARAMETERIZED constructor
-        Book book1 = new Book("Clean Code", "Robert C. Martin", 3200.0, 2008);
+        Book book1 = new Book("Clean Code", "Robert C. Martin", 3200.0, 2008, 464);
 
         // B. Create book2 via the DEFAULT constructor + setters
         Book book2 = new Book();
@@ -13,6 +13,7 @@ public class MainApp {
         book2.setAuthor("Joshua Bloch");
         book2.setPrice(4500.0);
         book2.setYear(2018);
+        book2.setPages(400);
 
         // C. Display both
         System.out.println("=== Book 1 ===");
@@ -24,10 +25,11 @@ public class MainApp {
         // D. Test VALIDATION -- these should be REJECTED
         System.out.println("\n--- Testing validation ---");
 
-        book1.setPrice(-500.0);  // Invalid price
-        book1.setYear(1200);     // Invalid year
-        book1.setTitle("");      // Invalid title
-        book1.setAuthor(null);   // Invalid author
+        book1.setPrice(-500.0);
+        book1.setYear(1200);
+        book1.setTitle("");
+        book1.setAuthor(null);
+        book1.setPages(0);
 
         // E. Valid changes should be accepted
         book1.setPrice(2900.0);
@@ -49,5 +51,6 @@ public class MainApp {
 
         // H. Static counter
         System.out.println("Total books created: " + Book.getBookCount());
+
     }
 }

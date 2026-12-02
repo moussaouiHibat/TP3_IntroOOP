@@ -1,5 +1,4 @@
 
-
 public class Book {
 
     // 1. Private Attributes (Encapsulation)
@@ -7,8 +6,9 @@ public class Book {
     private String author;
     private double price;
     private int year;
+    private int pages;
 
-    // 2. Static Attribute (shared by all objects)
+    // 2. Static Attribute
     private static int bookCount = 0;
 
     // 3. Default Constructor
@@ -17,21 +17,25 @@ public class Book {
         this.author = "Unknown";
         this.price = 1.0;
         this.year = 2026;
+        this.pages = 1;
+
         bookCount++;
     }
 
-    // 4. Parameterized Constructor (with validation)
-    public Book(String title, String author, double price, int year) {
+    // 4. Parameterized Constructor
+    public Book(String title, String author, double price, int year, int pages) {
         setTitle(title);
         setAuthor(author);
         setPrice(price);
         setYear(year);
+        setPages(pages);
+
         bookCount++;
     }
 
     // 5. Copy Constructor
     public Book(Book other) {
-        this(other.title, other.author, other.price, other.year);
+        this(other.title, other.author, other.price, other.year, other.pages);
     }
 
     // 6. Getters
@@ -49,6 +53,10 @@ public class Book {
 
     public int getYear() {
         return year;
+    }
+
+    public int getPages() {
+        return pages;
     }
 
     public static int getBookCount() {
@@ -88,12 +96,21 @@ public class Book {
         }
     }
 
+    public void setPages(int pages) {
+        if (pages > 0) {
+            this.pages = pages;
+        } else {
+            System.out.println("Invalid pages. Must be > 0.");
+        }
+    }
+
     // 8. Behavior
     public void displayInfo() {
         System.out.println("Title: " + title);
         System.out.println("Author: " + author);
         System.out.println("Price: " + price + " DA");
         System.out.println("Year: " + year);
+        System.out.println("Pages: " + pages);
         System.out.println("---------------------------");
     }
 
@@ -108,3 +125,4 @@ public class Book {
         System.out.println("Book counter has been reset.");
     }
 }
+
